@@ -2,7 +2,7 @@
 You work with the central RsScale class to operate with a money scale. The class provides the following members:
 
 ##### Methods
-  - `Open`
+  - [Open](#Open)
   - `Close`
   - `GetCurrencyName`
   - `SetCurrencyName`
@@ -27,7 +27,7 @@ You work with the central RsScale class to operate with a money scale. The class
 
 ***
 ### Methods
-#### Open
+####Open
 Opens a connection to a connected money scale device to use accounting operations. The money scale needs to be connected with its mini USB cable and turned into transfer mode. The transfer mode is initiated by press and holding the [+] device key.
 ##### Asynchronous signatures
 ```csharp
