@@ -3,27 +3,26 @@ You work with the central RsScale class to operate with a money scale. The class
 
 ##### Methods
   - [Open](#open)
-  - `Close`
-  - `GetCurrencyName`
-  - `SetCurrencyName`
-  - `GetAccountingValues`
-  - `RemoveDenomination`
-  - `SetDenominationValue`
-  - `SetDenominationWeight`
-  - `SetDenomionationText`
-  - `GetWeight`
-  - `GetFloatValue`
-  - `GetFloatStatus`
+  - [Close](#close)
+  - [GetCurrencyName](#getcurrencyname)
+  - [SetCurrencyName](#setcurrencyname)
+  - [GetAccountingValues](#getaccountingvalues)
+  - [RemoveDenomination](#removedenomination)
+  - [SetDenominationValue](#setdenominationvalue)
+  - [SetDenominationWeight](#setdenominationweight)
+  - [SetDenomionationText](#setdenomionationtext)
+  - [GetWeight](#getweight)
+  - [GetFloatValue](#getfloatvalue)
+  - [GetFloatStatus](#getfloatstatus)
 
 ##### Properties
-  - `IsConnected`
-  - `IsOpen`
+  - [IsConnected](#isconnected)
+  - [IsOpen](#isopen)
 
 ##### Constants
-  - `MaxCurrencies`
-  - `MaxDenominationTextLength`
-  - `Timeout`
-
+  - [MaxCurrencies](#maxcurrencies)
+  - [MaxDenominationTextLength](#maxdenominationtextlength)
+  - [Timeout](#timeout)
 
 ***
 ### Methods
@@ -52,7 +51,7 @@ The method returns `Task` to indicate weather the operation has finished.
   Raises if the there was a unknown protocol response or a timeout occured.
 
 ***
-#### Close
+####Close
 Closes and open money scale connection. The method is also called by the IDisposable implementation.
 ##### Asynchronous signatures
 ```csharp
@@ -77,7 +76,7 @@ The method returns `Task` to indicate weather the operation has finished.
   Raises if the there was a unknown protocol response or a timeout occured.
 
 ***
-#### GetCurrencyName
+####GetCurrencyName
 Gets the currency name as three letter ISO code
 ##### Asynchronous signatures
 ```csharp
@@ -108,7 +107,7 @@ The method returns the three letter currency name in ISO code as `Task<string>` 
   Raises if the currency index is out of range
 
 ***
-#### SetCurrencyName
+####SetCurrencyName
 Sets the currency name as three letter ISO code
 ##### Asynchronous signatures
 ```csharp
@@ -142,7 +141,7 @@ The method returns `Task` to indicate weather the operation has finished.
   Raises if the currency index is out of range
 
 ***
-#### GetAccountingValues
+####GetAccountingValues
 Gets a list with measured accounting details for each denomination in the given currency.
 ##### Asynchronous signatures
 ```csharp
@@ -175,7 +174,7 @@ The method returns a list of `AccountingItem` instances. Each contains the measu
   Raises if the currency index is out of range
 
 ***
-#### RemoveDenomination
+####RemoveDenomination
 Removes a denomination from currency.
 ##### Asynchronous signatures
 ```csharp
@@ -209,7 +208,7 @@ The method returns `Task` to indicate weather the operation has finished.
   Raises if the currency index is out of range
 
 ***
-#### SetDenominationValue
+####SetDenominationValue
 Set the value for a denomination.
 ##### Asynchronous signatures
 ```csharp
@@ -246,7 +245,7 @@ The method returns `Task` to indicate weather the operation has finished.
   Raises if the currency index is out of range
 
 ***
-#### SetDenominationWeight
+####SetDenominationWeight
 Sets the coin or banknote weight for a denomination.
 ##### Asynchronous signatures
 ```csharp
@@ -286,7 +285,7 @@ The method returns `Task` to indicate weather the operation has finished.
   Raises if the currency index is out of range
 
 ***
-#### SetDenomionationText
+####SetDenomionationText
 Sets a eight letter denomination text (RS 2000 devices only). Longer string will be trimmed.
 ##### Asynchronous signatures
 ```csharp
@@ -323,7 +322,7 @@ The method returns `Task` to indicate weather the operation has finished.
   Raises if the currency index is out of range
 
 ***
-#### GetWeight
+####GetWeight
 Gets the raw measured weight in gramm.
 ##### Asynchronous signatures
 ```csharp
@@ -351,7 +350,7 @@ The method returns the raw weight in gramm as `Task<double>` (`double`).
   Raises if the currency index is out of range
 
 ***
-#### GetFloatValue
+####GetFloatValue
 Gets the user-defined float value.
 ##### Asynchronous signatures
 ```csharp
@@ -379,7 +378,7 @@ The method returns the user-defined float value in lowest currency unit as `Task
   Raises if the currency index is out of range
 
 ***
-#### GetFloatStatus
+####GetFloatStatus
 Gets the indication if user-defined float is active.
 ##### Asynchronous signatures
 ```csharp
@@ -408,7 +407,7 @@ The method returns the float status as `Task<bool>` (`bool`).
 
 ***
 ### Properties
-#### IsConnected
+####IsConnected
 Indicates if a money scale is connected by USB.
 ##### Signature
 ```csharp
@@ -416,7 +415,7 @@ bool IsConnected { get; }
 ```
 
 ***
-#### IsOpen
+####IsOpen
 Indicates if a money scale connection is opened 
 ##### Signature
 ```csharp
@@ -425,7 +424,7 @@ bool IsOpen { get; }
 
 ***
 ### Constants
-#### MaxCurrencies
+####MaxCurrencies
 Defines the amount of installed currencies.
 ##### Signature
 ```csharp
@@ -433,7 +432,7 @@ int MaxCurrencies = 3;
 ```
 
 ***
-#### MaxDenominationTextLength
+####MaxDenominationTextLength
 Defines the max. text length for a denomination text.
 ##### Signature
 ```csharp
@@ -441,7 +440,7 @@ int MaxDenominationTextLength = 8;
 ```
 
 ***
-#### Timeout
+####Timeout
 Defines the default timeout for overloaded methods without timeout parameter.
 ##### Signature
 ```csharp
