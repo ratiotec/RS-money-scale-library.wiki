@@ -1,5 +1,4 @@
-### API Documentation
-You work with the central RsScale class to operate with a money scale. The class provides the following members:
+The API is centered on the RsScale class to operate with a money scale device. The class provides the following members:
 
 ##### Methods
   - [Open](#open)
