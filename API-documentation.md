@@ -2,7 +2,7 @@
 You work with the central RsScale class to operate with a money scale. The class provides the following members:
 
 ##### Methods
-  - [Open](#Open)
+  - [open](#open)
   - `Close`
   - `GetCurrencyName`
   - `SetCurrencyName`
