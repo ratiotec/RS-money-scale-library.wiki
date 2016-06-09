@@ -285,7 +285,7 @@ The method returns `Task` to indicate weather the operation has finished.
 
 ***
 ####SetDenomionationText
-Sets a eight letter denomination text (RS 2000 devices only). Longer string will be trimmed.
+Sets a eight letter denomination text (only on RS 2000 devices with version 17.09.15 or greater). Longer string will be trimmed.
 ##### Asynchronous signatures
 ```csharp
 async Task SetDenomionationTextAsync(int currencyIndex, int denominationIndex, string text)
