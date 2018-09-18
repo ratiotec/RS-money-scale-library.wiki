@@ -13,6 +13,10 @@ The API is centered on the RsScale class to operate with a money scale device. T
   - [GetWeight](#getweight)
   - [GetFloatValue](#getfloatvalue)
   - [GetFloatStatus](#getfloatstatus)
+  - [GetUserId](#getuserid)
+  - [SetUserId](#setuserid)
+  - [GetProfileName](#getprofilename)
+  - [SetProfileName](#setprofilename)
 
 ##### Properties
   - [IsConnected](#isconnected)
@@ -403,6 +407,110 @@ The method returns the float status as `Task<bool>` (`bool`).
 * ***ArgumentException***
 
   Raises if the currency index is out of range
+
+***
+####GetUserId
+Gets the current user id (RS 2000 devices only)
+##### Asynchronous signatures
+```csharp
+async Task<int> GetUserIdAsync()
+async Task<int> GetUserIdAsync(int timeout)
+```
+##### Synchronous signatures
+```csharp
+bool GetUserId()
+bool GetUserId(int timeout)
+```
+##### Parameters
+* ***timeout***
+
+  Sets a timeout in milliseconds.
+
+##### Return
+The method returns the current user id as `Task<int>` (`int`).
+##### Exceptions
+* ***InvalidOperationException***
+
+  Raises if the there was no connected or opened money scale. The exception is also thrown when a timeout occured.
+
+***
+####SetUserId
+Sets the current user id. The device will be reseted to user 0 if a parameter was given outside valid range. (RS 2000 devices only)
+##### Asynchronous signatures
+```csharp
+async Task SetUserIdAsync(int userId)
+async Task SetUserIdAsync(int userId, int timeout)
+```
+##### Synchronous signatures
+```csharp
+void SetUserId(int userId)
+void SetUserId(int userId)
+```
+##### Parameters
+* ***userId***
+
+  The new user id.
+
+* ***timeout***
+
+  Sets a timeout in milliseconds.
+
+##### Exceptions
+* ***InvalidOperationException***
+
+  Raises if the there was no connected or opened money scale. The exception is also thrown when a timeout occured.
+
+***
+####GetProfileName
+Gets the profile name (RS 2000 devices only)
+##### Asynchronous signatures
+```csharp
+async Task<char> GetProfileNameAsync()
+async Task<char> GetProfileNameAsync(int timeout)
+```
+##### Synchronous signatures
+```csharp
+bool GetProfileName()
+bool GetProfileName(int timeout)
+```
+##### Parameters
+* ***timeout***
+
+  Sets a timeout in milliseconds.
+
+##### Return
+The method returns the current profile as `Task<char>` (`char`).
+##### Exceptions
+* ***InvalidOperationException***
+
+  Raises if the there was no connected or opened money scale. The exception is also thrown when a timeout occured.
+
+***
+####SetProfileName
+Sets the profile name (RS 2000 devices only)
+##### Asynchronous signatures
+```csharp
+async Task SetProfileNameAsync(char name)
+async Task SetProfileNameAsync(char name, int timeout)
+```
+##### Synchronous signatures
+```csharp
+bool SetProfileName(char name)
+bool SetProfileName(char name, int timeout)
+```
+##### Parameters
+* ***name***
+
+  Profile name character
+
+* ***timeout***
+
+  Sets a timeout in milliseconds.
+
+##### Exceptions
+* ***InvalidOperationException***
+
+  Raises if the there was no connected or opened money scale. The exception is also thrown when a timeout occured.
 
 ***
 ### Properties
